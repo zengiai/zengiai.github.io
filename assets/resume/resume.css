@@ -2,6 +2,7 @@
   color: #111827;
   background: #ffffff;
   font-family:
+    "Geist",
     "PingFang SC",
     "Hiragino Sans GB",
     "Microsoft YaHei",
@@ -37,7 +38,7 @@ pre,
 kbd,
 samp {
   font-family:
-    "Google Sans Code",
+    "Geist Mono",
     "PingFang SC",
     "Hiragino Sans GB",
     "Microsoft YaHei",
@@ -47,54 +48,46 @@ samp {
 }
 
 .en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   text-align: left;
 }
 
 .global-nav a.en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 0.9rem;
   line-height: 64px;
   text-align: left;
 }
 
 .resume-toc a.en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 0.84rem;
   line-height: 1.45;
   text-align: left;
 }
 
 .eyebrow.en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 0.82rem;
   line-height: 1.25;
   text-align: left;
 }
 
 .action-button .en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 0.9rem;
   line-height: 1.2;
   text-align: left;
 }
 
 .content-section h2.en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 1.2rem;
   line-height: 1.35;
   text-align: left;
 }
 
 .project-item .item-heading h3 a.en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 1.05rem;
   line-height: 1.45;
   text-align: left;
 }
 
 .project-meta span.en-type {
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   font-size: 0.78rem;
   line-height: 1.45;
   text-align: left;
@@ -395,7 +388,6 @@ samp {
 .project-badge {
   display: inline-flex;
   align-items: center;
-  font-family: "Google Sans Code", "PingFang SC", monospace;
   min-height: 18px;
   padding: 0 6px;
   border: 1px solid #d8dee8;
